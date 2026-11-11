@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+    <h1>Моя перша HTML-форма</h1>
+    <form action="https://httpbin.org/post" method="POST">
+      <p>
+        <label for="name">Ім'я</label>
+        <input type="text" id="name" name="user_name">
+      </p>
+      <p>
+        <label for="birthday">Дата народження</label>
+        <input type="date" id="birthday" name="user_birthday">
+      </p>
+      <p>
+        <label for="email">Імейл</label>
+        <input type="email" id="email" name="user_email">
+      </p>
+      <p>
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="user_message"></textarea>
+      </p>
+      <p>
+        <button type="submit">Відправити</button>
+        <button type="reset">Очистити</button>
+      </p>
+      <h2>Ваші улюблені напої</h2>
+      <label><input type="checkbox" name="user_drinks">Чай</label>
+      <label><input type="checkbox" name="user_drinks">Кава</label>
+      <label><input type="checkbox" name="user_drinks">Гарячий шоколад</label>
+      <label><input type="checkbox" name="user_drinks">Лимонад</label>
+      <h2>Моя національність</h2>
+      <label><input type="radio">Румин</label>
+      <label><input type="radio">Поляк</label>
+      <label><input type="radio">Українець</label>
+    </form>
+    <picture>
+      <source media="(max-width: 467px)" srcset="https://picsum.photos/300/500">
+      <img src="https://picsum.photos/800/400" alt="Рандомне зображення">
+    </picture>
+    <script src="./script.js"></script>
+  </body>
+</html>
