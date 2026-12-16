@@ -1,0 +1,33 @@
+body { 
+    font-family: Arial, sans-serif; 
+    background: white; 
+    color: black;
+    padding: 20px;
+    max-width: 500px; 
+    margin: auto; 
+    }
+  body.dark { 
+    background: #222; 
+    color: white; 
+    }
+  input { 
+    display: block; 
+    width: 100%;
+    padding: 6px; 
+    margin-top: 4px; 
+    }
+  .error { 
+    color: red; 
+    font-size: 14px; 
+    }
+  #card {
+     border: 2px solid gray; 
+     padding: 20px; 
+     text-align: center; 
+     cursor: pointer; 
+     margin-top: 10px; 
+    }
+  #card.highlight {
+     background: royalblue;
+     color: white;
+    }
