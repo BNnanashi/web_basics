@@ -1,0 +1,159 @@
+:root {
+    --bg: #000000;
+    --text: #f3ede2;
+    --card: #17130f;
+    --card-border: #2e2720;
+    --accent: #e0a256;
+    --text-muted: #b9ae9c;
+    --radius: 14px;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    color: var(--text);
+    background-color: var(--bg);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    max-width: 1120px;
+}
+h1, h2 {
+    font-family: "Times New Roman";
+    line-height: 1.2;
+    margin: 0;
+}
+.shapka {
+    flex: 0 0 100%;
+    text-align: center;
+    padding: 24px 0 36px;
+    border: 1px solid var(--card-border);
+}
+.shapka h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 24px;
+}
+.shapka img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto 24px;
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+}
+.shapka p {
+    margin: 0 auto;
+    max-width: 56ch;
+    font-size: 1.2rem;
+    color: var(--text-muted);
+}
+.parmigiano,
+.motsarella,
+.brynza,
+.kamamber,
+.gauda,
+.gorgonzola {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 300px;
+    max-width: 350px;
+    text-align: left;
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 20px;
+    overflow: hidden;
+}
+.parmigiano {--accent: #e0a256; }
+.motsarella {--accent: #e9dcb5; }
+.brynza {--accent: #8fbf9f; }
+.kamamber {--accent: #bd6c53; }
+.gauda {--accent: #539bbd;}
+.gorgonzola {--accent: #b3ff00;}
+
+
+.brynza h2,
+.kamamber h2,
+.motsarella h2,
+.parmigiano h2,
+.gauda h2,
+.gorgonzola h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: var(--accent);
+}
+.brynza p,
+.kamamber p,
+.motsarella p,
+.parmigiano p,
+.gauda p,
+.gorgonzola p {
+    margin: 0;
+    color: var(--text);
+}
+.brynza img,
+.kamamber img,
+.motsarella img,
+.parmigiano img,
+.gauda img,
+.gorgonzola img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    background: #0d0b09;
+}
+body { margin: 0 auto; }
+.panel {
+    flex: 0 0 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+.panel input {
+    font: inherit;
+    padding: 8px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+    background: var(--card);
+    color: var(--text);
+}
+section[hidden] { display: none; }
+
+body.light {
+    --bg: #ffffff;
+    --text: #1f1a14;
+    --card: #f7f3ec;
+    --card-border: #ddd3c4;
+    --accent: #9a5b13;
+    --text-muted: #6b604f;
+}
+.light .parmigiano { --accent: #9a5b13; }
+.light .motsarella { --accent: #7d6a1f; }
+.light .brynza { --accent: #3f7a55; }
+.light .kamamber { --accent: #a04f37; }
+.light .gauda { --accent: #2f708f; }
+.light .gorgonzola { --accent: #4f7300; }
+
+.panel button {
+    font: inherit;
+    padding: 8px 16px;
+    border-radius: var(--radius);
+    border: 1px solid var(--accent);
+    background: var(--card);
+    color: var(--text);
+    cursor: pointer;
+}
